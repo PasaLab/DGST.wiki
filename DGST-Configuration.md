@@ -45,7 +45,7 @@ The core parameters required by DGST are：
     <tr>
 	<td>lcp.range</td>
         <td>128</td>
-        <td>Size of _range_ in the LCP-Range structure</td>
+        <td>Size of range in the LCP-Range structure</td>
     </tr>
     <tr>
 	<td>grouping.method</td>
