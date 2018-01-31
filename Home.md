@@ -1,1 +1,1 @@
-Welcome to the DGST wiki!
+Welcome to the DGST wiki, you can find pages below, we are still complementing this wiki.
