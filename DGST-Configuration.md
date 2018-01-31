@@ -1,6 +1,6 @@
 ## Configuration File
 
-The default configuration file of DGST is /conf/conf.properties. 
+The default configuration file of DGST is [conf/conf.properties](https://github.com/PasaLab/DGST/blob/master/conf/conf.properties). 
 
 ## Core Parameters
 
@@ -46,6 +46,11 @@ The core parameters required by DGST are：
 	<td>lcp.range</td>
         <td>128</td>
         <td>Size of range in the LCP-Range structure</td>
+    </tr>
+    <tr>
+	<td>sorting.method</td>
+        <td>java</td>
+        <td>Element-wise sorting method </td>
     </tr>
     <tr>
 	<td>grouping.method</td>
