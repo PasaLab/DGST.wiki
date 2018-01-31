@@ -67,15 +67,19 @@ The core parameters required by DGST are：
         <td>hdfs://master:9000/input</td>
         <td>The input data path on HDFS or local file system</td>
     </tr>
-  <tr>
+    <tr>
 	<td>output.location</td>
         <td>hdfs://master:9000/output</td>
         <td>The output data path on HDFS or local file system</td>
     </tr>
-  <tr>
+    <tr>
 	<td>working.dir</td>
         <td>hdfs://master:9000/tmp</td>
         <td>The tempoaray data path on HDFS or local file system</td>
     </tr>
-   
+    <tr>
+	<td>merged.filename</td>
+        <td>merged</td>
+        <td>Name of the merged string</td>
+    </tr>
 </table>
