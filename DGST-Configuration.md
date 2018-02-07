@@ -59,7 +59,7 @@ The core parameters required by DGST are：
     </tr>
     <tr>
 	<td>spark.partitions</td>
-        <td>48</td>
+        <td>96</td>
         <td>Computation parallelism on Spark</td>
     </tr>
     <tr>
